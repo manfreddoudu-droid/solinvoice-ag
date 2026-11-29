@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+target/
+.cargo-home/
+.avm-home/
+.rustup-home/
+work/
+.DS_Store
+*.log
+*-keypair.json
+keypair.json
+id.json
