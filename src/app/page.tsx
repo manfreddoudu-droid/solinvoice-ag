@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useWallet } from "@solana/wallet-adapter-react";
 import { useConnection } from "@solana/wallet-adapter-react";
@@ -92,7 +93,7 @@ export default function Dashboard() {
   }
   async function copy(text: string) { try { await navigator.clipboard.writeText(text); setToast("Copied to clipboard."); } catch { setToast(text); } }
 
-  return <main className="app-shell"><header className="topbar"><Link className="brand" href="/"><span className="brand-mark">S</span><span>SolInvoice<small>AI invoices on Solana devnet</small></span></Link><WalletControl/></header>
+  return <main className="app-shell"><header className="topbar"><Link className="brand" href="/"><Image className="brand-logo" src="/swift-invoice-logo.svg" alt="" width={42} height={42} priority/><span>Swift Invoice<small>AI invoices on Solana devnet</small></span></Link><WalletControl/></header>
     <h1 className="page-title">Your invoices</h1><p className="page-subtitle">Collect with confidence. Keep your independent work moving.</p>
     {loadError && <div className="error-banner">{loadError}</div>}
     <section className="summary-card"><div><div className="eyebrow">OKYEAME · YOUR BUSINESS BRIEFING</div><p>{summary}</p>{summaryError && <div className="metric-foot">{summaryError}</div>}</div><div className="summary-actions"><OkyeameButton text={summary} label="Read aloud"/><button className="primary-button" onClick={() => { setModal(true); setError(""); }}>＋ &nbsp;Create invoice</button></div></section>
