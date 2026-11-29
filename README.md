@@ -1,6 +1,6 @@
-# SolInvoice
+# Swift Invoice
 
-SolInvoice is an AI-assisted invoice and payment-link app for **Solana devnet**. Describe an invoice in plain language, review the structured draft, and share a Solana Pay QR/link. The public invoice page verifies matching confirmed transfers on-chain before showing **Paid**. Okyeame (Akan for “the one who speaks for the chief”) can read the dashboard, reminders, and payment confirmations aloud.
+Swift Invoice is an AI-assisted invoice and payment-link app for **Solana devnet**. Describe an invoice in plain language, review the structured draft, and share a Solana Pay QR/link. The public invoice page verifies matching confirmed transfers on-chain before showing **Paid**. Okyeame (Akan for “the one who speaks for the chief”) can read the dashboard, reminders, and payment confirmations aloud.
 
 **Deployment status:** the program code and generated program keypair/address are present in this repo, but devnet deployment is not complete yet. The program ID shown below will not work on-chain until the deployment script succeeds.
 
