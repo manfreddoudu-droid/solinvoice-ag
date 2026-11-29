@@ -14,7 +14,7 @@ export async function GET(_request: Request, context: { params: { id: string } }
   if (!db) return NextResponse.json({ error: "Payment request unavailable." }, { status: 503, headers: cors });
   const { data } = await db.from("invoices").select("id,status").eq("id", context.params.id).maybeSingle();
   if (!data) return NextResponse.json({ error: "Invoice not found." }, { status: 404, headers: cors });
-  return NextResponse.json({ label: "SolInvoice", icon: new URL("/icon.svg", _request.url).toString() }, { headers: cors });
+  return NextResponse.json({ label: "Swift Invoice", icon: new URL("/swift-invoice-logo.svg", _request.url).toString() }, { headers: cors });
 }
 
 export async function POST(request: Request, context: { params: { id: string } }) {
